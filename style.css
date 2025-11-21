@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f3f3;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.questao {
+    background: black;
+    color: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 550px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.questao:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.6);
+    background: #1a1a1a;
+}
+
+.questao h3 {
+    margin: 0 0 12px 0;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #357ac9;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.97);
+}
